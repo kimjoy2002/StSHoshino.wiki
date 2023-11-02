@@ -31,9 +31,9 @@
 | Prepare || Nothing. || 
 |}
 
-At the beginning, Binah repeatedly acts in the following order: Raging Sandstorm, Atsilut's Light, and Fires of Severity. <br>
+At the beginning, Binah repeatedly acts in the following order: Raging Sandstorm -> Atsilut's Light -> Fires of Severity. <br>
 When HP drops below 50%, Binah will use Prepare next turn. <br>
-After the Prepare action, repeat the actions in the following order: Purifying Storm, Fires of Severity, and Raging Sandstorm. 
+After the Prepare action, repeat the actions in the following order: Purifying Storm -> Fires of Severity -> Raging Sandstorm. 
 
 
 {| class="wikitable" style="margin:auto"
