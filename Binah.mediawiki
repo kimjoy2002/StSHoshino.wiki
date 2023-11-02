@@ -1,0 +1,44 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Binah
+|-
+| colspan="3"| [[File:https://github.com/kimjoy2002/StSHoshino/assets/15514433/95b6aa6d-1be2-4eb5-924c-7d57ac785771|caption]]
+|-
+| rowspan="2" | HP
+| 180
+|
+|-
+| 190
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Atsilut's Light || Deal 12 damage || 
+|-
+| Deal 13 damage || A4~
+|-
+| Fires of Severity || Deal 3 X 4 damage. || 
+|-
+| rowspan="2" | Purifying Storm || Deal 36 damage and apply 3 Vulnerable. || 
+|-
+| Deal 39 damage and apply 3 Vulnerable. || A4~
+|-
+| rowspan="2" | Raging Sandstorm || Shuffles 2 SandStorms to your discard pile. || 
+|-
+| Shuffles 3 SandStorms to your discard pile. || A19~
+|-
+| Prepare || Nothing. || 
+|}
+
+At the beginning, Binah repeatedly acts in the following order: Raging Sandstorm, Atsilut's Light, and Fires of Severity. <br>
+When HP drops below 50%, Binah will use Prepare next turn. <br>
+After the Prepare action, repeat the actions in the following order: Purifying Storm, Fires of Severity, and Raging Sandstorm. 
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|State Card
+|-
+| SandStorms || Draw 1 card
+|}
+
