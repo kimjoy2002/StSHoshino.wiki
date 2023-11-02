@@ -1,7 +1,7 @@
 {| class="wikitable" style="margin:auto"
 !colspan="3"|Binah
 |-
-| colspan="3"| [[File:https://github.com/kimjoy2002/StSHoshino/assets/15514433/95b6aa6d-1be2-4eb5-924c-7d57ac785771|caption]]
+| colspan="3"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280070950-95b6aa6d-1be2-4eb5-924c-7d57ac785771.PNG]]
 |-
 | rowspan="2" | HP
 | 180
