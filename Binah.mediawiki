@@ -39,6 +39,6 @@ After the Prepare action, repeat the actions in the following order: Purifying S
 {| class="wikitable" style="margin:auto"
 !colspan="2"|State Card
 |-
-| SandStorms || Draw 1 card
+| SandStorm || Draw 1 card
 |}
 
