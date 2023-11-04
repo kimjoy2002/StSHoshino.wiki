@@ -1,11 +1,13 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Shiro
+!colspan="4"|Shiro
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445408-88156a8d-4600-4525-be08-1ec5fd5ab464.PNG]]
 |-
 | rowspan="2" | HP
 | 80
 |
+|  rowspan="2" | Start Buff : <BR> Reflectable
+
 |-
 | 90
 | A9~
