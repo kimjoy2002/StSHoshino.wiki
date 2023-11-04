@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"| Hifumi
+!colspan="4"| Hifumi
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446891-6f49c10a-f9d2-4815-848f-46c1cb569a20.PNG]]
 |-
 | rowspan="2" | HP
 | 750
 |
+|  rowspan="2" | Start Buff : <BR> Invincible 300 (A19~ 200)
 |-
 | 800
 | A9~
@@ -31,13 +32,14 @@
 |}
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"| Peroro
+!colspan="4"| Peroro
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446893-6c5fe67d-5fab-40a8-bf80-cfc0f15a2759.PNG]]
 |-
 | rowspan="2" | HP
 | 40
 |
+|  rowspan="2" | Start Buff : <BR> Immortality
 |-
 | 45
 | A9~
@@ -65,7 +67,7 @@ After resurrection, Peroro always uses a single attack first and then alternates
 |-
 | Peroro's Ritual || Unplayable. Ethereal. When this card is drawn, Strengthen Peroro.
 |-
-| Peroro's Ritual+ || Unplayable. Ethereal. When this card is drawn, Strengthen Peroro. If this card is Exhausted, Add a copy of this card into discard pile.
+| Peroro's Ritual+ || Unplayable. When this card is drawn, Strengthen Peroro. If this card is Exhausted, Add a copy of this card into discard pile.
 |-
 | colspan="2"| When Pororo's Ritual comes into the hand, it increases Peroro's HP by 4, increases the damage of a single attack by 3, and increases the damage of multiple attacks by 1. This buff persists even if Peroro dies.
 |}
@@ -79,6 +81,8 @@ After resurrection, Peroro always uses a single attack first and then alternates
 | Taunt || You can only point to Peroro as the target of the card.
 |-
 | Explode || When killed, Deal X damage to the player.
+|-
+| immortality || Respawns next turn, even if killed.
 |}
 
 
