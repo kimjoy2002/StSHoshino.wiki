@@ -1,11 +1,13 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Hod
+!colspan="4"|Hod
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445754-b7d966d7-332e-4b6d-873c-7998ab18864b.PNG]]
+
 |-
 | rowspan="2" | HP
 | 410
 |
+|  rowspan="2" | Start Buff : <BR> 2 Artifact (A19~ 3 Artifact) <BR> Behind the Glory
 |-
 | 420
 | A9~
@@ -39,13 +41,14 @@
 |}
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Invader Pillar
+!colspan="4"|Invader Pillar
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445756-e83bb8bf-4926-4bb3-bcd6-478c310d6034.PNG]]
 |-
 | rowspan="2" | HP
 | 54
 |
+|  rowspan="2" | Start Buff : <BR> 1 Artifact <BR> Behind the Glory
 |-
 | 56
 | A9~
