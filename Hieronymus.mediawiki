@@ -1,0 +1,63 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Hieronymus
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 450
+|
+|-
+| 470
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Damasus' Call || Deal 7 X 3 damage.  || 
+|-
+| Deal 8 X 3 damage. || A4~
+|-
+| Vulgate's Sacred Book || Apply 2 Weak and 2 Frail.  || 
+|-
+| rowspan="2" | Reaper's Execution || Deal 25 damage. ||
+|-
+| Deal 27 damage. || A4~
+|-
+| rowspan="2" | Desert Penance || Deal 7 X 4 damage. ||
+|-
+| Deal 8 X 3 damage. || A4~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Relic
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 8
+|
+|-
+| 6
+| A19~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Activate(Green) || Increases Hieronymus’ strength by 2. Set Relic Hp to 1. ||  Green Relic
+|-
+| Activate(Red) || Shuffles 2 Burns to your discard pile. Set Relic Hp to 1. ||  Green Relic
+|-
+|}
+
+Hieronymus appears with two relics. <br>
+The green relic's HP increases by 1 when a skill card is used. When the green relic's HP is full, cards cannot be drawn. <br>
+The red relic's HP increases by 1 when a attack card is used. When the red relic's HP is full, the cost of all cards increases by 1. <br>
+When relics reach full HP, they perform unique actions and their HP is set back to 1.<br><br>
+
+Has a 30% chance to use Damasus' Call, a 40% chance to use Vulgate's Sacred Book, and a 30% chance to use Desert Penance. <br>
+However, Vulgate's Sacred Book cannot be used over 2 turns when used once, Damasus' Call cannot be used consecutively, and Desert Penance cannot be used 3 times in a row.
+
+
