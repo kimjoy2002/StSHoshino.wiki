@@ -1,0 +1,66 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Perorodzilla
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 530
+|
+|-
+| 550
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Bubble || Deal 9 damage. || 
+|-
+| Deal 10 damage. || A4~
+|-
+| rowspan="3" | Incandescent Eye Laser|| Deal 14 damage. Apply 2 Vulnerable. || 
+|-
+| Deal 15 damage. Apply 2 Vulnerable. || A4~
+|-
+| Deal 15 damage. Apply 3 Vulnerable. || A19~
+|-
+| Summon Perorominions || Summons up to 2 Peroros. || 
+|-
+| rowspan="2" | Hyper Spiral Eye Laser || Deal 11 X 3 damage. Then summons up to 2 Peroros. || 
+|-
+| Deal 12 X 3 damage. Then summons up to 2 Peroros. || A4~
+|-
+| Howl || Nothing. ||
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Peroro
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 49~51
+|
+|-
+| 53~55
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Attack || Deal 6 damage. || 
+|-
+| rowspan="2" | Absorption || Increases Perorodzilla's strength by 1 and disappears. || 
+|-
+| Increases Perorodzilla's strength by 2 and disappears. || A19~
+|-
+|}
+
+
+Perorozilla appears with two Peroros. <br>
+The sequence of actions is as follows: Bubble -> Incandescent Eye Laser -> Summon Perorominions -> Bubble -> Incandescent Eye Laser -> howl -> Hyper Spiral Eye Laser <br>
+Peroro attacks two turn and is always absorbed into Perorozilla on the 3rd turn. <br>
+If you kill Peroro directly, deals 50 damage to Perorozilla.
+
