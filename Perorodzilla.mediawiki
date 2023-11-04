@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Perorodzilla
+!colspan="4"|Perorodzilla
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445906-107fd844-60e4-42e2-9b9a-c38e0a77265d.PNG]]
 |-
 | rowspan="2" | HP
 | 530
 |
+|  rowspan="2" | Start Buff : <BR> NONE
 |-
 | 550
 | A9~
@@ -35,13 +36,14 @@
 |}
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Peroro
+!colspan="4"|Peroro
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445908-36b2be6b-bb62-49c0-a19d-05c0f5080596.PNG]]
 |-
 | rowspan="2" | HP
 | 49~51
 |
+|  rowspan="2" | Start Buff : <BR> Hive Mind
 |-
 | 53~55
 | A9~
@@ -63,4 +65,10 @@ Perorozilla appears with two Peroros. <br>
 The sequence of actions is as follows: Bubble -> Incandescent Eye Laser -> Summon Perorominions -> Bubble -> Incandescent Eye Laser -> howl -> Hyper Spiral Eye Laser <br>
 Peroro attacks two turn and is always absorbed into Perorozilla on the 3rd turn. <br>
 If you kill Peroro directly, deals 50 damage to Perorozilla.
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Hive Mind || If you kill this minion, Deal 50 damage to boss. But when absorbed by the boss, Boss gains 1 Strength. (A19~ 2 Strength)
+|}
 
