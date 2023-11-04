@@ -1,0 +1,86 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Hifumi
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 750
+|
+|-
+| 800
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Help me, Peroro-sama! || Apply 2 Weak and 2 Frail. Shuffles 3 Peroro's Ritual and 1 Peroro's Ritual+ to your draw pile. || 
+|-
+| Apply 2 Weak and 2 Frail. Shuffles 2 Peroro's Ritual and 2 Peroro's Ritual+ to your draw pile. || A19~
+|-
+| Peroro-sama's Support || Apply 2 Weak and Taunt. (Next turn, you can only attack with Peroro.)  || 
+|-
+| rowspan="2" | Angry Adelie's Blessing || Apply 30 Explode to Peroro. Power of the next Explode increases by 15. || 
+|-
+| Apply 35 Explode to Peroro. Power of the next Explode increases by 15. || A4~
+|-
+| rowspan="2" | Collector's Spirit || Gain 40 Block. Apply 2 Vulnerable and 2 Frail. Shuffles 2 Peroro's Ritual to your draw pile. ||
+|-
+| Gain 45 Block. Apply 2 Vulnerable and 2 Frail. Shuffles 2 Peroro's Ritual to your draw pile. || A4~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Peroro
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 40
+|
+|-
+| 45
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Beam (Single) || Deal 15 damage. ||
+|-
+| Beam (Multi) || Deal 1 X 6 damage. || 
+|-
+|}
+
+You can meet Hifumi by obtaining a Peroro doll from the special Hifumi event in Act 3 and proceeding to Act 4. <br>
+This event can always be encountered as the first event through the mod settings. <br><br>
+Hifumi appears with a deactivated Peroro. Hifumi also has an Invincible buff. <br>
+Hifumi uses Help me, Peroro-sama! on the first turn, uses Peroro-sama's Support and Angry Adelie's Blessing in random order on turns 2 and 3, and uses Collector's Spirit on turn 4.<br>
+Afterwards, the actions of turns 2 to 4 are repeated for 3 turns each.<br><br>
+A deactivated Peroro will always be resurrected during its turn, and will not die even if its HP becomes 0 and will be deactivated. <br>
+After resurrection, Peroro always uses a single attack first and then alternates with multi-hit attacks and repeats attacks.
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|State Card
+|-
+| Peroro's Ritual || Unplayable. Ethereal. When this card is drawn, Strengthen Peroro.
+|-
+| Peroro's Ritual+ || Unplayable. Ethereal. When this card is drawn, Strengthen Peroro. If this card is Exhausted, Add a copy of this card into discard pile.
+|-
+| colspan="2"| When Pororo's Ritual comes into the hand, it increases Peroro's HP by 4, increases the damage of a single attack by 3, and increases the damage of multiple attacks by 1. This buff persists even if Peroro dies.
+|}
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Invincible || Caps all damage and HP loss taken to X each turn.
+|-
+| Taunt || You can only point to Peroro as the target of the card.
+|-
+| Explode || When killed, Deal X damage to the player.
+|}
+
+
+
+
