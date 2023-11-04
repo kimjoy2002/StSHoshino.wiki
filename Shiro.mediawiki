@@ -1,0 +1,48 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Shiro
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 80
+|
+|-
+| 90
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Dun-Dun-Dun! || Shuffles 3 BOOM！！ to your discard pile. || 
+|-
+| Shuffles 2 BOOM！！ and 1 BOOM！！+ to your discard pile. || A4~
+|-
+| Do Nothing || Nothing. || 
+|-
+| rowspan="2" | Keep Rollin' Rollin' Rollin'! || Deal 16 damage. || 
+|-
+| Deal 18 damage. || A4~
+|-
+|}
+
+Enter the battle with the Reflectable power. <br>
+Repeat "Dun-Dun-Dun! -> Do Nothing -> Keep Rollin' Rollin' Rollin'!" <br>
+If Shiro dies, she will be replaced by Kuro the next turn. <br>
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|State Card
+|-
+| BOOM！！ || Unplayable. Ethereal. At the end of your turn, take 5 damage.
+|-
+| BOOM！！+ || Unplayable. Ethereal. At the end of your turn, take 8 damage.
+|}
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Reflectable || If you completely block this boss' attack, you will return the attack.
+|}
+
