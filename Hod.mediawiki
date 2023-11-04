@@ -1,0 +1,78 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Hod
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 410
+|
+|-
+| 420
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Destruction Type I || Deal 13 damage. Gain 2 Strength. || 
+|-
+| Deal 15 damage. Gain 2 Strength. || A4~
+|-
+| rowspan="2" | Destruction Type II || Deal 9 X 2 damage. || 
+|-
+| Deal 10 X 2 damage. || A4~
+|-
+| Invader Pillar Generation ||  Summon Hod Pillar. (up to 2) || 
+|-
+| rowspan="3" | Energy Overload || Gain 2 Artifact. Gain 2 Strength. || 
+|-
+| Gain 2 Artifact. Gain 3 Strength. || A4~
+|-
+| Gain 3 Artifact. Gain 3 Strength. || A19~
+|-
+| Radiance Glory || Deal 6 X 4 damage. || 
+|-
+| rowspan="2" | In the Shadow of Honor || All allies gain 10 Block and 1 Artifact.  || 
+|-
+| All allies gain 11 Block and 1 Artifact.  || A4~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Invader Pillar
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 54
+|
+|-
+| 56
+| A9~
+|}
+
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Attack || Deal 8 damage. || 
+|-
+| Debuff || Next turn, decreases energy by 1. || 
+|-
+|}
+
+Start with 2 Artifact (A19~ 3 Artifact) and Behind the Glory power. <br>
+Always use Invader Pillar Generation for the first turn. <br>
+On turns 2 and 3, Destruction Type I and Destruction Type II are used in random order. <br>
+After that, it's back to the beginning, using Invader Pillar Generation again. If 2 Pillars have already been summoned, use In the Shadow of Honor. <br>
+When HP becomes half, use Energy Overload the next turn. <br>
+After that, use Radiance Glory. After that, it will use Radiance Glory every 3 turns, and for the other 2 turns it will use Destruction Type I and Destruction Type II in random order. <br>
+The Invader Pillar is also summoned with 1 Artifact and the Behind the Glory power. <br>
+Invader Pillar repeats Attack and Debuff in that order. <br>
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Behind the Glory || If all the Artifact disappear, Gain 3 Vulnerable.
+|}
+
