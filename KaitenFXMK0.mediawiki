@@ -1,0 +1,42 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|KaitenFXMK0
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 480
+|
+|-
+| 490
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| MUGEN KAITEN SUPER SHRIMP MACHINE GUN || Deal 4 X 3 damage. || 
+|-
+| rowspan="2" | MUGEN KAITEN HYPER SARDINE MISSILES || Deal 17 damage. || 
+|-
+| Deal 18 damage. || A4~
+|-
+| rowspan="2" | MUGEN KAITEN ULTRA PLATE SHIELD|| Gain 15 Block and 5 Plate Armor || 
+|-
+| Gain 16 Block and 6 Plate Armor || A4~
+|-
+| rowspan="2" | MUGEN KAITEN FINAL MACKEREL SLASH || Deal 32 damage. The damage of the next SLASH increases by 10. || 
+|-
+| Deal 35 damage. The damage of the next SLASH increases by 10. || A4~
+|-
+|}
+
+
+Randomly uses machine gun, missile, and shield. <br>
+Same skill cannot be used twice in a row, and the shield cannot be used on the first turn and within 2 turns of use. <br>
+Always uses FINAL MACKEREL SLASH every 4 turns. <br><br>
+
+Every time 40 damage is received, the color of Kaitenger's magic circle changes, and the colors have the following effects in order. <br>
+Pink : All damage is increased by 30% <br>
+Red : Apply 2 Vulnerable the target. <br>
+Green : At the end of turn, Gain 3 Strength. <br>
+
