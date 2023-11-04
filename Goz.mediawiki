@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"| Goz
+!colspan="4"| Goz
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446082-7b32c90b-2365-4722-b0a9-775f4b1dc352.PNG]]
 |-
 | rowspan="2" | HP
 | 540
 |
+|  rowspan="2" | Start Buff : <BR> Now You See Us
 |-
 | 560
 | A9~
@@ -35,13 +36,14 @@
 |}
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Goz (Clone)
+!colspan="4"|Goz (Clone)
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446079-a1ba58e3-3962-4794-967e-20235f1aec31.PNG]]
 |-
 | HP
 | 150
 |
+|  rowspan="2" | Start Buff : <BR> NONE
 |-
 |}
 
@@ -76,4 +78,10 @@ A card with a hidden gift is marked, and when you use that card, the gift card i
 !colspan="2"|State Card
 |-
 | Gift || Unplayable. Every time into the draw pile, hides in the card. At the end of your turn, take 15 damage.
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Now You See Us || After taking 250 damage, Immediately creates a clone and changes the pattern.
 |}
