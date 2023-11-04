@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|KaitenFXMK0
+!colspan="4"|KaitenFXMK0
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445814-601003c0-be06-4f48-9ca8-bb2b9a738a92.PNG]]
 |-
 | rowspan="2" | HP
 | 480
 |
+|  rowspan="2" | Start Buff : <BR> Heart Ablaze
 |-
 | 490
 | A9~
@@ -39,4 +40,14 @@ Every time 40 damage is received, the color of Kaitenger's magic circle changes,
 Pink : All damage is increased by 30% <br>
 Red : Apply 2 Vulnerable the target. <br>
 Green : At the end of turn, Gain 3 Strength. <br>
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Heart Ablaze || Pink : All damage is increased by 30% <br>
+Red : Apply 2 Vulnerable the target. <br>
+Green : At the end of turn, Gain 3 Strength. <br>
+After taking 40 damage, it switches in the order of Pink -> Red -> Green.
+|}
 
