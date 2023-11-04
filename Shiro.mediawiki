@@ -16,7 +16,7 @@
 |-
 | rowspan="2" | Dun-Dun-Dun! || Shuffles 3 BOOM！！ to your discard pile. || 
 |-
-| Shuffles 2 BOOM！！ and 1 BOOM！！+ to your discard pile. || A4~
+| Shuffles 2 BOOM！！ and 1 BOOM！！+ to your discard pile. || A19~
 |-
 | Do Nothing || Nothing. || 
 |-
