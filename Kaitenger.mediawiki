@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kaitenger Red
+!colspan="4"|Kaitenger Red
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445641-b0898323-77f9-416e-abe0-306fd63b5aa1.PNG]]
 |-
 | rowspan="2" | HP
 | 75
 |
+|  rowspan="2" | Start Buff : <BR> MUGEN KAITEN
 |-
 | 80
 | A9~
@@ -27,13 +28,14 @@
 
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kaitenger Green
+!colspan="4"|Kaitenger Green
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445639-3afaeaa2-5743-4f63-a0c5-5c44801aa876.PNG]]
 |-
 | rowspan="2" | HP
 | 32
 |
+|  rowspan="2" | Start Buff : <BR> MUGEN KAITEN
 |-
 | 35
 | A9~
@@ -53,13 +55,14 @@
 
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kaitenger Pink
+!colspan="4"|Kaitenger Pink
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445640-c17eb834-0e9d-4c36-ae3a-d52c7b631a04.PNG]]
 |-
 | rowspan="2" | HP
 | 32
 |
+|  rowspan="2" | Start Buff : <BR> MUGEN KAITEN
 |-
 | 35
 | A9~
@@ -80,13 +83,14 @@
 
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kaitenger Yellow
+!colspan="4"|Kaitenger Yellow
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445642-bd161b65-d875-4016-b067-c450d5ee4b6a.PNG]]
 |-
 | rowspan="2" | HP
 | 32
 |
+|  rowspan="2" | Start Buff : <BR> MUGEN KAITEN
 |-
 | 35
 | A9~
@@ -107,13 +111,14 @@
 
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kaitenger Black
+!colspan="4"|Kaitenger Black
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445638-6591e011-4090-42ff-89df-55dd78335d94.PNG]]
 |-
 | rowspan="2" | HP
 | 32
 |
+|  rowspan="2" | Start Buff : <BR> MUGEN KAITEN
 |-
 | 35
 | A9~
@@ -137,4 +142,12 @@ If a Kaitenger dies, it will be replenished every turn until the number is 3, an
 The order in which Kaitenger is summoned is random, and the attack pattern starts randomly and repeats the two patterns. <br>
 However, Kaitenger Red always starts with normal attacks. (A19~ starts with “Kaiten Pose! Red of Zealousness!”)
 
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| MUGEN KAITEN || If die, Kaitenger will be summoned the next turn. (up to 5)
+|-
+| Taunt || You can only point to Kaitenger Red as the target of the card.
+|}
 
