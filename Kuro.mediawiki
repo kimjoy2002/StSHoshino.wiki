@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"|Kuro
+!colspan="4"|Kuro
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280445452-5bbc6376-d128-4733-9b5c-937096d9ec0c.PNG]] 
 |-
 | rowspan="2" | HP
 | 170
 |
+|  rowspan="2" | Start Buff : <BR> Reflectable
 |-
 | 180
 | A9~
