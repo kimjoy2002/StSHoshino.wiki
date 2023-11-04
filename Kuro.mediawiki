@@ -1,0 +1,36 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kuro
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 170
+|
+|-
+| 180
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Apathy Syndrome || Apply 4 Vulnerable. || 
+|-
+| rowspan="2" | Charge！！！ || Deal 11 damage. || 
+|-
+| Deal 12 damage. || A4~
+|-
+|}
+
+Enter the battle with the Reflectable power. <br>
+Use Apathy Syndrome on the first turn, and then use Charge!!! for the next 3 turns. <br>
+Then repeat from the beginning. <br>
+
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Reflectable || If you completely block this boss' attack, you will return the attack.
+|}
+
