@@ -1,0 +1,29 @@
+Welcome to the StSHoshino wiki!
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"| HOSHINO MOD BOSS
+|-
+| colspan="3" | ACT 1
+|-
+| [[Binah]]
+| [[Shiro]] & [[Kuro]]
+| [[Kaitenger]]
+|-
+| colspan="3"| ACT 2
+|-
+| [[Hod]]
+| [[Perorodzilla]]
+| [[KaitenFXMK0]]
+|-
+| colspan="3"| ACT 3
+|-
+| [[Chesed]]
+| [[Goz]]
+| [[Hieronymus]]
+|-
+| colspan="3"| ACT 3
+|-
+| colspan="3"| [[Hifumi]] (Hidden)
+|-
+|}
