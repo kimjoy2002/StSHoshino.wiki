@@ -1,0 +1,140 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kaitenger Red
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 75
+|
+|-
+| 80
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Summon kaitenzers. || Summons kaitensers. || 
+|-
+| rowspan="2" | Normal Attack || Deal 5 damage. || 
+|-
+| Deal 6 damage. || A4~
+|-
+| Kaiten Pose! Red of Zealousness! || Apply Taunt to Player. || 
+|-
+|}
+
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kaitenger Green
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 32
+|
+|-
+| 35
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Normal Attack || Deal 6 damage. || 
+|-
+| Deal 7 damage. || A4~
+|-
+| Kaiten Pose! Green of Weekend OT || Deal 4 X 4 damage. || 
+|-
+|}
+
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kaitenger Pink
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 32
+|
+|-
+| 35
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Normal Attack || Deal 6 damage. || 
+|-
+| Deal 7 damage. || A4~
+|-
+| rowspan="2" | Kaiten Pose! Pink of Pure Heart! || All Kaitenger gain 1 Strength next turn. || 
+|-
+| All Kaitenger gain 2 Strength next turn. || A19~
+|-
+|}
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kaitenger Yellow
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 32
+|
+|-
+| 35
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Normal Attack || Deal 6 damage. || 
+|-
+| Deal 7 damage. || A4~
+|-
+| rowspan="2" | Kaiten Pose! Yellow of Passion! || Deal 14 damage. || 
+|-
+| Deal 15 damage. || A4~
+|-
+|}
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Kaitenger Black
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 32
+|
+|-
+| 35
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Normal Attack || Deal 6 damage. || 
+|-
+| Deal 7 damage. || A4~
+|-
+| rowspan="2" | Kaiten Pose! Black of Shrewdness! || Deal 5 damage. Apply 2 Vulnerable next turn. || 
+|-
+| Deal 6 damage. Apply 2 Vulnerable next turn. || A4~
+|-
+|}
+
+It starts with only Kaitenger Red, and up to 3 Kaitengers are summoned on the first turn. <br>
+If a Kaitenger dies, it will be replenished every turn until the number is 3, and up to 5 Kaitengers will be summoned. <br>
+The order in which Kaitenger is summoned is random, and the attack pattern starts randomly and repeats the two patterns. <br>
+However, Kaitenger Red always starts with normal attacks. (A19~ starts with “Kaiten Pose! Red of Zealousness!”)
+
+
