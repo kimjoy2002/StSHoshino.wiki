@@ -124,11 +124,11 @@
 |-
 | rowspan="2" | Gatling || Deal 6 X 3 damage. || 
 |-
-| Deal 7 X 3 damage. || A12~
+| Deal 7 X 3 damage. || A2~
 |-
 | rowspan="2" | Nuke || Deal 45 damage. || 
 |-
-| Deal 48 damage. || A12~
+| Deal 48 damage. || A2~
 |-
 |}
 
