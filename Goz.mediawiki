@@ -1,0 +1,79 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Goz
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 540
+|
+|-
+| 560
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Surprise Present || Adds 3 Gift into your draw pile. || 
+|-
+| Adds 4 Gift into your draw pile. || A19~
+|-
+| rowspan="2" | Attack || Deal 24 damage. || 
+|-
+| Deal 26 damage. || A4~
+|-
+| rowspan="2" | Debuff Attack || Deal 14 damage. Apply 1 Weak and 1 Frail. || 
+|-
+| Deal 15 damage. Apply 1 Weak and 1 Frail. || A4~
+|-
+| rowspan="2" | Scream Rider || Deal 46 damage. || 
+|-
+| Deal 49 damage. || A4~
+|-
+| Extra Present || Adds 2 Gift into your draw pile. Apply 2 Vulnerable and 2 Frail. || 
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Goz (Clone)
+|-
+| colspan="3"| 
+|-
+| HP
+| 150
+|
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Appear || Gain 1 Strength. || Clone
+|-
+| Gain 3 Strength. || Real
+|-
+| rowspan="2" | Attack || Deal 9 damage. || 
+|-
+| Deal 10 damage. || A4~
+|-
+| rowspan="2" | Three Light Monte || Deal 13 X 3 damage. || Use only the real thing
+|-
+| Deal 14 X 3 damage. || A4~ Use only the real thing
+|-
+|}
+
+Goz always uses Surprise Present on the first turn. <br>
+From then on, repeat Attack -> Debuff Attack -> Scream Rider -> Extra Present. <br>
+If Goz takes 250 damage, he will immediately be separated into 3 body. <br><br>
+Two of them are clones and only one is real, and the first turn pattern is different so you can recognize the clone. <br>
+After separation, increase Strength in Appear pattern on the first turn and attack for 2-3 turns. On turn 4, the real uses Three Light Monte and the clones rest.<br>
+When the real one dies, it returns to its original Goz. The remaining HP is HP before separation - Clone HP.<br><br>
+Gifts are hidden in random cards when entered into a deck. Prioritizes higher rarity and cost cards.<br>
+A card with a hidden gift is marked, and when you use that card, the gift card is added to your hand.
+
+
+{| class="wikitable" style="margin:auto"
+!colspan="2"|State Card
+|-
+| Gift || Unplayable. Every time into the draw pile, hides in the card. At the end of your turn, take 15 damage.
+|}
