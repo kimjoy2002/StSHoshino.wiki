@@ -160,9 +160,5 @@ Giga Mecha: start with Artifact 1. Use Bomb and Gatling alternately in random or
 !colspan="2"|Power
 |-
 | Solid Kingdom || Takes only 10% of all damage before defeating the remaining 3 waves.
-|-
-| Taunt || You can only point to Peroro as the target of the card.
-|-
-| Explode || When killed, Deal X damage to the player.
 |}
 
