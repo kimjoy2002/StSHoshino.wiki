@@ -1,0 +1,152 @@
+{| class="wikitable" style="margin:auto"
+!colspan="3"| Chesed 
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 105
+|
+|-
+| 110
+| A9~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Witness My Supreme Powers || All allies gain 15 Block. Gain 3 Supreme Power. || 
+|-
+| All allies gain 18 Block. Gain 3 Supreme Power. || A4~
+|-
+| Debuff || Apply 2 Weak. Shuffles 2 Dazed to your discard pile. ||
+|-
+| Call of the Throne || Summons a unit of mechanical soldiers. || 
+|-
+| Exposed Throne || Nothing. || 
+|-
+| rowspan="2" | Majesty's Mercy || Deal 40 damage. Gain 10 Strength. || 
+|-
+| Deal 45 damage. Gain 10 Strength. || A4~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Cyber Drone
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 25~33
+|
+|-
+| 27~35
+| A7~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Attack || Deal 5 damage. || 
+|-
+| Deal 6 damage. || A2~
+|-
+| rowspan="2" | Self-destruct || Deal 20 damage. || 
+|-
+| Deal 25 damage. || A17~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Robo Soldier
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 70~80
+|
+|-
+| 72~82
+| A7~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Attack || Deal 7 damage. || 
+|-
+| Deal 9 damage. || A2~
+|-
+| rowspan="2" | Self-destruct || Deal 35 damage. || 
+|-
+| Deal 40 damage. || A17~
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Mount Turret
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 120
+|
+|-
+| 125
+| A7~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| Attack || Deal 20 damage. Apply 2 Vulnerable || 
+|-
+|}
+
+{| class="wikitable" style="margin:auto"
+!colspan="3"|Giga Mecha
+|-
+| colspan="3"| 
+|-
+| rowspan="2" | HP
+| 200
+|
+|-
+| 205
+| A7~
+|}
+
+{| class="wikitable" style="margin:auto"
+| Pattern || Description || Ascension
+|-
+| rowspan="2" | Bomb || Deal 24 damage. || 
+|-
+| Deal 26 damage. || A2~
+|-
+| rowspan="2" | Gatling || Deal 6 X 3 damage. || 
+|-
+| Deal 7 X 3 damage. || A12~
+|-
+| rowspan="2" | Nuke || Deal 45 damage. || 
+|-
+| Deal 48 damage. || A12~
+|-
+|}
+
+Chesed only takes 10% damage until defeats unit of mechanical soldiers 3 times. <br>
+The robot units that are summoned are in the following order:<br>
+First: 4 Cyber Drone (A19~ 3 Cyber Drone + 1 Robo Soldier) <br>
+Second: 1 Cyber Drone + 1 Robo Soldier + 1 Mount Turret <br>
+Third: 1 Cyber Drone + 1 Giga Mecha (A19~ 1 Robo Soldier + 1 Giga Mecha) <br><br>
+
+While the monster is present, repeat Witness My Supreme Powers and Debuff in random order.<br>
+If all monsters die, they immediately switch to the summon action.<br>
+If all three summons die, they lose the 90% damage reduction buff and are converted to the Exposed Throne action.<br>
+After this, only the Majesty's Mercy action is repeated.<br><br>
+
+Robot units behavior patterns:<br>
+Cyber Drone: It self-destructs after two attacks.<br>
+Robo Soldier: It self-destructs after 3 attacks.<br>
+Mount Turret: start with Artifact 1. Only uses debuff attacks.<br>
+Giga Mecha: start with Artifact 1. Use Bomb and Gatling alternately in random order for 3 turns. After 3 turns, only use Nuke.<br>
+
+
