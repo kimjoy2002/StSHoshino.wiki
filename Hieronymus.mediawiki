@@ -1,11 +1,12 @@
 {| class="wikitable" style="margin:auto"
-!colspan="3"| Hieronymus
+!colspan="4"| Hieronymus
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446700-b7934909-9a01-4e22-9565-c17a774f4b61.PNG]]
 |-
 | rowspan="2" | HP
 | 450
 |
+|  rowspan="2" | Start Buff : <BR> NONE
 |-
 | 470
 | A9~
@@ -31,15 +32,16 @@
 |}
 
 {| class="wikitable" style="margin:auto"
-!colspan="3"| Relic
+!colspan="4"| Relic
 |-
-| colspan="3"| 
+| colspan="4"| [[https://github-production-user-asset-6210df.s3.amazonaws.com/15514433/280446702-1c4f5d30-07c7-415b-85ff-b87671d28adf.PNG]]
 |-
 | rowspan="2" | HP
-| 8
+| 9
 |
+|  rowspan="2" | Start Buff : <BR> Holy Light (Green, Red)
 |-
-| 6
+| 7
 | A19~
 |}
 
@@ -61,3 +63,10 @@ Has a 30% chance to use Damasus' Call, a 40% chance to use Vulgate's Sacred Book
 However, Vulgate's Sacred Book cannot be used over 2 turns when used once, Damasus' Call cannot be used consecutively, and Desert Penance cannot be used 3 times in a row.
 
 
+{| class="wikitable" style="margin:auto"
+!colspan="2"|Power
+|-
+| Holy Light (Green) || Cannot be attacked. Heal 1 HP every time a Skill card is used. When HP is full, Cannot draw cards until the end of the turn.
+|-
+| Holy Light (Red) || Cannot be attacked. Heal 1 HP every time a #yAttack card is used. When HP is full, increases the cost of all cards by 1 until the end of the turn.
+|}
